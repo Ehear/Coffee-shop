@@ -1,0 +1,21 @@
+{
+  "name": "coffee-shop-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.ts",
+    "start": "node src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1",
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "~6.0",
+    "vitest": "^4.1.12"
+  }
+}
